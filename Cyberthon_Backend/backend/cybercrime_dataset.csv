@@ -1,0 +1,250 @@
+Complaint,Category
+I received an email asking for my bank account details and OTP.,Phishing
+Someone sent me a fake link pretending to be from my bank.,Phishing
+I got a text message saying I won a lottery and need to pay fees to claim it.,Phishing
+A caller pretending to be from the tax department asked for my Aadhaar number.,Phishing
+I received a WhatsApp message with a suspicious link asking me to verify my account.,Phishing
+Someone impersonating my bank called and asked for my credit card CVV.,Phishing
+I got an email from a fake company offering a job asking for my personal documents.,Phishing
+A fake website identical to my bank's portal stole my login credentials.,Phishing
+I received an SMS claiming my account will be blocked unless I share my OTP immediately.,Phishing
+Someone sent me a phishing email disguised as a delivery notification.,Phishing
+I clicked on a link in an email that looked like Amazon and entered my password.,Phishing
+A scammer pretending to be customer support asked for my net banking password.,Phishing
+I received a fake email from PayPal asking me to update my billing information.,Phishing
+Someone called pretending to be from the electricity board demanding immediate payment.,Phishing
+I got a message saying my KYC is expiring and to click a link to update it.,Phishing
+A fraudulent email asked me to reset my Google account password through a fake link.,Phishing
+I received an email with a fake invoice attachment that tried to steal my credentials.,Phishing
+Someone sent a fake UPI payment request pretending to be a customer.,Phishing
+A text message asked me to call a number to reactivate my debit card.,Phishing
+I received a fake email from HR department asking for my bank details for salary credit.,Phishing
+Someone hacked into my Instagram account and changed the password.,Hacking
+My email account was accessed without my permission from an unknown location.,Hacking
+Unauthorized login detected on my Facebook account from a foreign IP address.,Hacking
+Someone broke into my computer remotely and installed malware.,Hacking
+My WiFi network was hacked and someone is using my internet.,Hacking
+My online gaming account was compromised and all my items were stolen.,Hacking
+Someone gained unauthorized access to my company server and stole data.,Hacking
+My phone was hacked and someone is reading my messages.,Hacking
+An attacker exploited a vulnerability in my website and defaced it.,Hacking
+Someone hacked my Twitter account and posted inappropriate content.,Hacking
+My cloud storage account was breached and files were downloaded without permission.,Hacking
+Someone bypassed my two-factor authentication and accessed my bank account.,Hacking
+An unknown person gained access to my security cameras remotely.,Hacking
+My LinkedIn account was hacked and fake messages were sent to my contacts.,Hacking
+Someone brute forced their way into my WordPress admin panel.,Hacking
+My smart home devices were hacked and someone is controlling them remotely.,Hacking
+An attacker intercepted my network traffic using a man-in-the-middle attack.,Hacking
+Someone used a keylogger to capture my passwords without my knowledge.,Hacking
+My database server was breached and customer records were leaked.,Hacking
+Unauthorized access to my Snapchat account resulted in private photos being viewed.,Hacking
+I was scammed by an online seller who never delivered the product.,Fraud
+A fake investment website promised high returns and stole my money.,Fraud
+I paid for a service online but received nothing in return.,Fraud
+Someone created a fake e-commerce website to collect payment without shipping goods.,Fraud
+I was tricked into transferring money through a fake cryptocurrency trading platform.,Fraud
+A fraudulent loan app charged hidden fees and harassed me for repayment.,Fraud
+I was scammed during an online auction where the item description was completely false.,Fraud
+Someone convinced me to invest in a Ponzi scheme through social media.,Fraud
+A fake charity website collected donations but kept the money.,Fraud
+I was scammed by a dating app where the person asked for money after gaining trust.,Fraud
+An online gambling site refused to pay my winnings and blocked my account.,Fraud
+Someone sold me counterfeit products through a fake branded website.,Fraud
+A fraudulent travel agency took my payment but never booked the tickets.,Fraud
+I was scammed by an MLM scheme that promised unrealistic returns.,Fraud
+Someone used a fake UPI app to show a successful payment that never went through.,Fraud
+A work-from-home job scam took my registration fee and disappeared.,Fraud
+I was tricked into buying fake insurance policies online.,Fraud
+An online store ran a fake flash sale and never delivered any orders.,Fraud
+Someone created a clone of a popular shopping app to steal payment information.,Fraud
+A fake tech support call convinced me to pay for unnecessary computer repairs.,Fraud
+Someone created a fake social media profile using my name and photos.,Identity Theft
+My Aadhaar number was used to open a bank account without my knowledge.,Identity Theft
+Someone stole my PAN card details and filed fake tax returns.,Identity Theft
+My personal information was used to take a loan that I never applied for.,Identity Theft
+A fake profile with my identity is being used to scam people online.,Identity Theft
+Someone used my stolen credit card details to make online purchases.,Identity Theft
+My identity was stolen and used to create fake accounts on multiple platforms.,Identity Theft
+Someone impersonated me on social media and sent inappropriate messages to my contacts.,Identity Theft
+My passport details were used fraudulently to book international flights.,Identity Theft
+Someone used my photo and identity to create a matrimonial profile without consent.,Identity Theft
+My personal details leaked from a data breach were used to apply for credit cards.,Identity Theft
+Someone forged my digital signature to authorize financial transactions.,Identity Theft
+My email was used to register on suspicious websites without my knowledge.,Identity Theft
+Someone stole my identity and applied for government benefits in my name.,Identity Theft
+A criminal used my driver's license information to create a fake ID.,Identity Theft
+Someone cloned my SIM card and is receiving my messages and calls.,Identity Theft
+My biometric data was compromised and used for unauthorized Aadhaar authentication.,Identity Theft
+Someone assumed my identity online and damaged my professional reputation.,Identity Theft
+My medical records were stolen and used to fraudulently claim insurance.,Identity Theft
+Someone opened utility accounts using my stolen personal information.,Identity Theft
+Someone is sending me threatening messages on social media.,Cyberbullying
+I am being harassed through constant abusive emails from an anonymous sender.,Cyberbullying
+Someone posted defamatory content about me on a public forum.,Cyberbullying
+I am being cyberstalked by someone who tracks my online activity.,Cyberbullying
+Someone uploaded my private photos online without my consent.,Cyberbullying
+A person is spreading false rumors about me through group chats.,Cyberbullying
+I am receiving death threats from an anonymous account on Instagram.,Cyberbullying
+Someone created a hate page targeting me on Facebook.,Cyberbullying
+I am being blackmailed online with threats to leak my private information.,Cyberbullying
+Someone recorded my video call without permission and is threatening to share it.,Cyberbullying
+A group of people is coordinating harassment against me on Twitter.,Cyberbullying
+Someone is impersonating me online and posting offensive content in my name.,Cyberbullying
+I am receiving continuous sexual harassment messages from an unknown profile.,Cyberbullying
+Someone hacked my private photos and is using them to blackmail me.,Cyberbullying
+A classmate is bullying me through anonymous messaging apps.,Cyberbullying
+Someone doxed my personal information including address and phone number online.,Cyberbullying
+I am being trolled and receiving hate speech on my YouTube channel.,Cyberbullying
+Someone is threatening to release my private conversations publicly.,Cyberbullying
+An ex-partner is posting my intimate images online without my consent.,Cyberbullying
+Someone is sending me threatening voice messages through WhatsApp.,Cyberbullying
+My computer screen shows a message demanding payment to unlock my files.,Ransomware
+All my documents have been encrypted and a ransom note appeared on my desktop.,Ransomware
+A popup says my system is locked by the FBI and I need to pay a fine.,Ransomware
+My company's entire network has been encrypted by ransomware attackers.,Ransomware
+I received an email attachment that locked all my files and demands Bitcoin.,Ransomware
+My phone is locked with a message demanding payment through cryptocurrency.,Ransomware
+A ransomware attack encrypted our hospital's patient records.,Ransomware
+My business files are held hostage and attackers want payment within 48 hours.,Ransomware
+A malicious software locked my laptop and displays a countdown timer for payment.,Ransomware
+Someone planted ransomware through a USB drive that encrypted our office computers.,Ransomware
+My cloud backup was also encrypted by the same ransomware that hit my local machine.,Ransomware
+A ransomware gang contacted us demanding millions to restore our database.,Ransomware
+My NAS drive was encrypted by ransomware and all family photos are inaccessible.,Ransomware
+An employee accidentally clicked a link that deployed ransomware across our network.,Ransomware
+My school's computer lab systems were all locked by a ransomware attack.,Ransomware
+A fake Windows update installed ransomware that encrypted all my personal files.,Ransomware
+Our small business server was hit by ransomware demanding payment in Monero.,Ransomware
+My external hard drive got encrypted when I connected it to an infected computer.,Ransomware
+A ransomware attack on our accounting software locked all financial records.,Ransomware
+Someone disguised ransomware as a legitimate software installer and it encrypted everything.,Ransomware
+Hi,Not Cybercrime
+Hello,Not Cybercrime
+Hey there,Not Cybercrime
+Good morning,Not Cybercrime
+How are you,Not Cybercrime
+What's up,Not Cybercrime
+Thank you,Not Cybercrime
+Goodbye,Not Cybercrime
+Nice to meet you,Not Cybercrime
+Test,Not Cybercrime
+Testing 123,Not Cybercrime
+Just checking,Not Cybercrime
+The weather is really nice today.,Not Cybercrime
+I had a great dinner last night at a restaurant.,Not Cybercrime
+My cat is sleeping on the couch right now.,Not Cybercrime
+I need to buy groceries from the supermarket.,Not Cybercrime
+The movie I watched yesterday was really good.,Not Cybercrime
+I am planning a trip to the mountains next week.,Not Cybercrime
+My car needs an oil change soon.,Not Cybercrime
+I forgot to water my plants this morning.,Not Cybercrime
+The traffic on the highway was terrible today.,Not Cybercrime
+I lost my wallet on the street yesterday.,Not Cybercrime
+My flight got delayed by three hours at the airport.,Not Cybercrime
+I need help with my math homework.,Not Cybercrime
+The football match last night was exciting.,Not Cybercrime
+I am looking for a new apartment to rent.,Not Cybercrime
+My neighbor's dog keeps barking at night.,Not Cybercrime
+I want to learn how to play guitar.,Not Cybercrime
+The new phone I bought has a great camera.,Not Cybercrime
+I slipped and fell on a wet floor at the mall.,Not Cybercrime
+My internet connection is slow today.,Not Cybercrime
+I am feeling tired after a long day at work.,Not Cybercrime
+Can you recommend a good book to read?,Not Cybercrime
+I need to fix the leaking tap in my kitchen.,Not Cybercrime
+sdfghjkl,Not Cybercrime
+asdf,Not Cybercrime
+123456,Not Cybercrime
+abc xyz,Not Cybercrime
+random words here nothing important,Not Cybercrime
+lol ok bye,Not Cybercrime
+I don't know what to write here.,Not Cybercrime
+Please help me,Not Cybercrime
+I want to file a complaint about bad customer service at a shop.,Not Cybercrime
+My order from the local store was damaged during delivery.,Not Cybercrime
+The electricity bill seems too high this month.,Not Cybercrime
+I had a dispute with my landlord about the rent.,Not Cybercrime
+Someone scratched my car in the parking lot.,Not Cybercrime
+I received a wrong item from an offline store.,Not Cybercrime
+My child was bullied at school by another student.,Not Cybercrime
+I need information about filing a consumer complaint.,Not Cybercrime
+My train ticket was not refunded after cancellation.,Not Cybercrime
+The restaurant served me stale food and refused a refund.,Not Cybercrime
+I received a call from someone claiming to be from my bank. They said my account would be blocked unless I shared the OTP sent to my phone. I shared it and lost money.,Phishing
+"A text message arrived with a link to update my KYC details. When I clicked it and entered my banking password, unauthorized transactions happened.",Phishing
+Someone impersonated a customer service executive on Twitter and asked for my credit card CVV to process a refund. Now my card is charged.,Phishing
+I got a fake email from PayPal saying my account is restricted. It directed me to a fake website where I entered my login credentials.,Phishing
+"A person called me pretending to be from the electricity board, asking me to pay a past due bill immediately via a link or power would be cut.",Phishing
+I received a WhatsApp message offering a part-time job. They asked me to pay a registration fee and share my bank details for salary deposit.,Phishing
+"A fake courier service sent me an SMS saying my package was delayed and asked me to pay a small customs fee via a link, stealing my payment details.",Phishing
+I was asked to download a remote access app like AnyDesk by someone claiming to be my internet provider's support team. They accessed my bank.,Phishing
+A fraudulent email claiming to be from the Income Tax Department asked me to click a link to claim my tax refund.,Phishing
+I received an SMS about winning a lucky draw from a supermarket. The link asked for my Aadhaar and PAN card details to claim the prize.,Phishing
+"Someone sent me a QR code on WhatsApp to receive payment for an item I was selling, but it deducted money from my account instead.",Phishing
+"I got an email that looked exactly like Netflix, asking me to update my expired payment method. It was a phishing site.",Phishing
+A scammer called saying my credit card was compromised and asked me to verify my details including the OTP to 'block' the fraudulent transaction.,Phishing
+I entered my details on a fake government portal promising subsidies. They used my details to access my bank account.,Phishing
+"A text saying 'Your UPI payment of Rs. 5000 is pending, click here to receive' tricked me into entering my UPI PIN.",Phishing
+"Someone claiming to be from my telecom provider asked me to forward an SMS to upgrade my SIM to 5G, which was actually a SIM swap attempt.",Phishing
+"I received a phishing email disguised as a Google Security Alert, urging me to change my password on a malicious domain.",Phishing
+A fake Facebook login page was sent to me by a 'friend' asking me to vote for them in a contest. It stole my credentials.,Phishing
+"I was contacted by a fake travel agent offering extremely cheap flights, but they asked for my credit card details directly over the phone.",Phishing
+An email claiming my Apple ID was locked provided a link to a fake Apple portal where I entered my password and payment details.,Phishing
+A fraudulent SMS said my bank account was suspended due to suspicious activity and provided a link to a fake login page.,Phishing
+Someone impersonating Paytm KYC support called and asked me to download a screen-sharing app to complete my verification.,Phishing
+"I received an email from what looked like my HR department, asking me to click a link to view a new company policy, stealing my employee login.",Phishing
+"A fake alert popped up on my computer saying it was infected with a virus, urging me to call a support number where they asked for my credit card.",Phishing
+I got a text message claiming I had a missed delivery from FedEx. The link led to a page asking for a $2 redelivery fee and my card details.,Phishing
+"Someone pretending to be a buyer on OLX asked me to scan a QR code to receive the advance payment, but it sent money from my account.",Phishing
+A fake email from Amazon claimed my recent order couldn't be shipped until I updated my payment method via their link.,Phishing
+I received a call offering a pre-approved personal loan. They asked for my net banking credentials as 'proof of income'.,Phishing
+A text message from 'Voter ID update' asked me to click a link and submit my bank details to link my Aadhaar.,Phishing
+I got a fake email from a cryptocurrency exchange saying there was an unauthorized login attempt and to click a link to secure my account.,Phishing
+My food delivery is over an hour late and the restaurant won't answer.,Not Cybercrime
+The washing machine I bought last week stopped working and the warranty center is not helping.,Not Cybercrime
+My landlord hasn't returned my security deposit even after two months.,Not Cybercrime
+I want to report a pothole on my street that has caused multiple accidents.,Not Cybercrime
+The local grocery store gave me expired milk and refused to exchange it.,Not Cybercrime
+I missed my train because the display board at the station showed the wrong platform.,Not Cybercrime
+My neighbor plays loud music every night until 3 AM and it's bothering us.,Not Cybercrime
+I ordered a blue shirt but received a red one from the online clothing store.,Not Cybercrime
+The ATM machine deducted the amount from my account but didn't dispense cash. Usually resolves in 3 days but I'm worried.,Not Cybercrime
+I lost my keys at the park yesterday and couldn't get into my house.,Not Cybercrime
+Hi,Not Cybercrime
+Hello,Not Cybercrime
+Good morning,Not Cybercrime
+Good afternoon,Not Cybercrime
+Good evening,Not Cybercrime
+Hey there,Not Cybercrime
+How are you,Not Cybercrime
+What's up,Not Cybercrime
+Sir,Not Cybercrime
+Madam,Not Cybercrime
+I am going to college,Not Cybercrime
+Weather is good today,Not Cybercrime
+Testing,Not Cybercrime
+Just checking,Not Cybercrime
+Thank you,Not Cybercrime
+Thanks a lot,Not Cybercrime
+Okay,Not Cybercrime
+Bye,Not Cybercrime
+Please help me,Not Cybercrime
+I have a problem,Not Cybercrime
+Can you solve this,Not Cybercrime
+What is your name,Not Cybercrime
+Are you a bot,Not Cybercrime
+I am hungry,Not Cybercrime
+Where is the nearest police station,Not Cybercrime
+My phone is not charging,Not Cybercrime
+The internet is slow today,Not Cybercrime
+I forgot my wifi password,Not Cybercrime
+My laptop screen is broken,Not Cybercrime
+How to cook rice,Not Cybercrime
+Is it raining outside,Not Cybercrime
+I want to book a ticket,Not Cybercrime
+Can I get a refund for my dress,Not Cybercrime
+My dog ran away,Not Cybercrime
+The traffic is very heavy,Not Cybercrime
+What is the time,Not Cybercrime
+Hello sir how to use this app,Not Cybercrime
